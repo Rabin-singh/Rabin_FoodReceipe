@@ -29,7 +29,7 @@ void showStudentAboutDialog(BuildContext context) {
             ),
             const SizedBox(height: 14),
             Text(
-              'Mahato Rabin Ku mar',
+              'Mahato Rabin Kumar',
               style: theme.textTheme.titleMedium?.copyWith(
                 fontWeight: FontWeight.bold,
               ),
